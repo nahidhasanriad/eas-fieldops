@@ -25,7 +25,7 @@ export default function DashboardScreen() {
     <ScreenContainer refreshing={loading} onRefresh={refresh}>
       <View style={styles.headerBlock}>
         <Text style={[styles.eyebrow, { color: theme.colors.primary }]}>FIELD OPERATIONS</Text>
-        <Text style={[styles.greeting, { color: theme.colors.text }]}>Welcome back, Alex</Text>
+        <Text style={[styles.greeting, { color: theme.colors.text }]}>Welcome back, Nahid</Text>
         <Text style={[styles.subGreeting, { color: theme.colors.textMuted }]}>
           Here&apos;s what&apos;s happening across your operations today.
         </Text>
